@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --tela-de-fundo-principal: #F5F5F0;
+    --tela-de-fundo:#FFFFFF;
+    --primary:#E8A838;
+    --text:#1A1A1A;
+    --text-secondary:#6B6B6B;
+    --erro:#E05252;
+    --font-family : Inter, sans-serif;
+
+}
+
+body{
+    background-color: var(--tela-de-fundo-principal);
+    margin: auto;
+    font-family: var(--font-family);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+
+.container{
+    background-color: var(--tela-de-fundo);
+    width: 1000px;
+    margin: 0 auto;
+}
+
+h1{
+    color: var(--text);
+    font-weight: bold;
+    font-size: 32px;
+    padding-top: 40px;
+    margin-left: 40px;
+}
+p{
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-top: 8px;
+    margin-left: 40px;
+}
+
+#select-raca{
+    margin-top: 40px;
+    margin-left: 40px;
+    height: 48px;
+    width: 320px; 
+    background-color: var(--tela-de-fundo);
+    color: var(--text-secondary);
+    border: 1px solid var(--text);
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+#resultado{
+    padding:20px 0px;
+    margin-left: 40px;
+}
+
+#cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 40px 40px 40px;
+    margin-top: 10px;
+}
